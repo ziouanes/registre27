@@ -4,6 +4,7 @@ using DevExpress.UserSkins;
 using System;
 using System.Collections.Generic;
 using System.Data.SqlClient;
+using System.Configuration;
 using System.Globalization;
 using System.Linq;
 using System.Threading;
@@ -41,7 +42,7 @@ namespace Registre_27
         }
 
 
-         public static SqlConnection sql_con = new SqlConnection(@"server =192.168.100.92;database = lawsuits ; user id = log1; password=P@ssword1965** ;MultipleActiveResultSets = True;");
+         public static SqlConnection sql_con = new SqlConnection(ConfigurationManager.ConnectionStrings["Registre27Db"].ConnectionString);
 
 
 

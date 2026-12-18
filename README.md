@@ -62,7 +62,7 @@ The script also switches the database collation to Arabic.
 
 1. Create the `lawsuits` database and its tables by running the table definitions from `Registre_27/~vs620B.sql` in SQL Server Management Studio.
 2. Add the courts (`Mahkama`) and rulings (`hokm`) you need, since the case form picks them from these tables.
-3. Open `Registre_27/Program.cs` and set the `SqlConnection` connection string to your own SQL Server instance and credentials.
+3. In `Registre_27`, copy `Registre_27/connectionStrings.example.config` to `Registre_27/connectionStrings.config` and put your own SQL Server server, database and credentials in it. `connectionStrings.config` is ignored by git, so the password stays on your machine.
 4. Open `registre27.sln` in Visual Studio, restore the NuGet packages (Dapper) and run the `Registre_27` project.
 
 ## Usage
